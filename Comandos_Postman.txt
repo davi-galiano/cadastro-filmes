@@ -1,0 +1,50 @@
+------------POST-----------
+http://127.0.0.1:5000/Filme
+---------------------------
+
+Body - raw - JSON
+
+{
+  "titulo": "Matrix",
+  "diretor": "Lana e Lilly Wachowski",
+  "ano": 1999,
+  "genero": "Ficção Científica",
+  "duracao": 136
+}
+
+{
+  "titulo": "O Senhor dos Anéis: A Sociedade do Anel",
+  "diretor": "Peter Jackson",
+  "ano": 2001,
+  "genero": "Fantasia",
+  "duracao": 178
+}
+
+{
+  "titulo": "Deus Não Está Morto",
+  "diretor": "Harold Cronk",
+  "ano": 2014,
+  "genero": "Drama",
+  "duracao": 113
+}
+
+{
+  "titulo": "Interestelar",
+  "diretor": "Christopher Nolan",
+  "ano": 2014,
+  "genero": "Ficção Científica",
+  "duracao": 169
+}
+
+{
+  "titulo": "O Menino do Pijama Listrado",
+  "diretor": "Mark Herman",
+  "ano": 2008,
+  "genero": "Drama",
+  "duracao": 94
+}
+
+------------GET------------
+http://127.0.0.1:5000/Filme
+http://127.0.0.1:5000/Filme/1
+---------------------------
